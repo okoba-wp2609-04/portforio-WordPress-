@@ -1,0 +1,815 @@
+@charset "utf-8";
+
+/* 
+Theme Name:Portfolio-RikakoOhkoba-
+Description:ポートフォリオサイト用テンプレート
+Version:1.0
+Author:Rikako.O
+*/
+
+:root{
+    --color_base:#EEF2F6;
+    --color_main:#5D5B93;
+    --color_accent:#CE6096;
+    --color_button:#ffffff;
+    --font_heading:"Zen Kaku Gothic New";
+    --font_button:"Zen Kaku Gothic New";
+    --fontsize_nav:24px;
+    --fontsize_headingPC:32px;
+    --fontsize_button:24px;
+    --fontsize_heading3:24px;
+    --br_button:36px;
+    --mb_headingPC:20px
+}
+
+body{
+    font-family: 'Noto Sans JP',sans-serif;
+    color: var(--color_main);
+    font-size: 16px;
+    background-color: var(--color_base);
+    line-height: 1.2;
+}
+
+img{
+    width: 100%;
+}
+
+.innerWrap{
+    max-width: 960px;
+    width: 85%;
+    margin: 0 auto;
+}
+
+/* ボタン */
+/* 装飾同時指定 */
+.mainButton{
+    background-color: var(--color_main);
+    border-radius: var(--br_button);
+    padding: 10px 10px;
+    display: block;
+    width: 264px;
+    margin: 0 auto;
+}
+
+
+/* hover */
+.mainButton:hover{
+    background-color: var(--color_accent);
+    transition-property: background-color;
+    transition-duration: 200ms;
+    transition-timing-function: ease-out;
+    transition-delay: 0ms;
+}
+
+.accentButton:hover  , .listButton:hover::after{
+    opacity: 0.5;
+    transition-property: opacity;
+    transition-duration: 200ms;
+    transition-timing-function: ease-out;
+    transition-delay: 0ms;
+}
+
+/* 下層ページロゴ画像 */
+main h1 img{
+    width: clamp(5rem, 3.0099rem + 7.2368vw, 8.4375rem);
+}
+
+
+/* ★★★★★ここからトップページ */
+/* ヘッダーエリア */
+ul{
+    display: flex;
+    justify-content: end;
+    gap: 32px;
+    text-transform: uppercase;
+    font-size: var(--fontsize_nav);
+    font-family: var(--font_heading);
+}
+
+nav{
+    margin: 10px auto;
+}
+
+/* header ul li img{
+        width: 50px;
+} */
+
+header ul li{
+    position: relative;
+}
+
+
+header ul li:first-child::before{
+    content: url(../images/home_free.svg);
+    position: absolute;
+    width: 24px;
+    left: -30px;
+    top: 2px;
+    color: var(--color_main);
+
+}
+
+
+header img{
+    width: 48px;
+    display: block;
+    margin-left: auto;
+    position: relative;
+    
+}
+
+#hamburgerIcon{
+    top: 64px;
+    display: none;
+}
+
+.pcHeader ul li:hover{
+    opacity: 0.6;
+}
+
+/* ヒーローエリア */
+.hero{
+    background-color: var(--color_main);
+    margin-bottom: 120px;
+    padding: 20px 0 8px 56px;
+    height: 120px;
+}
+
+.hero img{
+    width:200px;
+}
+/* 
+h1{
+    position: relative;
+}
+
+.hero img{
+    position: absolute;
+    left: 22.75%;
+} */
+
+
+/* worksエリア */
+/* 下層ページ共通見出し同時に指定 */
+.heading{
+    font-size: clamp(1.5rem, 1.2105rem + 1.0526vw, 2rem);
+    text-transform: uppercase;
+    font-family: var(--font_heading);
+    font-weight: bold;
+    margin-top: 32px;
+}
+
+
+.works h2{
+/* font-size: var(--fontsize_headingPC);
+text-transform: uppercase;
+font-family: var(--font_heading);
+font-weight: bold; */
+margin-bottom: var(--mb_headingPC);
+}
+
+.works p{
+    font-size: var(--fontsize_button);
+    text-transform: uppercase;
+    font-family: var(--font_button);
+    color: var(--color_button);
+    text-align: center;
+    margin-top: 80px;
+    font-weight: bold;
+}
+
+.works .detailLink{
+    color: var(--color_main);
+    font-size: 1rem;
+    text-align: center;
+    margin: 32px 0 16px;
+    font-weight: 400;
+}
+
+/* .works p a{
+    background-color: var(--color_main);
+    border-radius: var(--br_button);
+    padding: 10px 10px;
+} */
+
+.worksDetail{
+    /* display: grid; */
+    grid-template-rows: repeat(2,1fr);
+    grid-template-columns: repeat(2,1fr);
+    /* height: 420px; */
+
+    background-color: rgba(183, 241, 200, 0.027);
+    border: 8px solid #faf8f8;
+    padding: 20px;
+    box-shadow: 4px 4px 16px 4px #41414436;
+}
+
+.thumbnail01{
+    grid-row: 1 / 3;
+    grid-column: 1 / 2;
+    height: 100%;
+}
+.thumbnail02{
+    grid-row: 2 / 3;
+    grid-column: 1 / 3;
+    margin: auto;
+}
+
+.thumbnail03{
+    grid-row: 1 / 3;
+    grid-column: 2 / 3;
+    height: 100%;
+}
+
+.thumbnail04{
+    grid-row: 3 / 4;
+    grid-column: 1 / 3;
+    width: 100%;
+}
+
+/* コンテンツを左右の配置にしてバランス調整 */
+.mainContents{
+    display: flex;
+    margin: 0 auto;
+    justify-content: space-between;
+    gap: clamp(1.875rem, -11.2739rem + 25.5319vw, 7.875rem);
+}
+
+.works{
+    width: 60%;
+}
+
+.mainRight{
+    width: 40%;
+}
+
+
+
+
+/* profileエリア */
+
+.profile h2{
+    margin-bottom: var(--mb_headingPC);
+}
+
+.profile figure{
+    display: flex;
+}
+
+.profile p{
+    font-size: var(--fontsize_button);
+    text-transform: uppercase;
+    color: var(--color_button);
+    font-weight: bold;
+    font-family: var(--font_button);
+    margin-top: 48px;
+    text-align: right;
+    margin-bottom: var(--mb_headingPC);
+    text-align: center;
+}
+
+/* .profile a{
+    background-color: var(--color_main);
+    border-radius: var(--br_button);
+    padding: 10px 10px;
+} */
+
+.profile{
+    margin-bottom: 176px;
+}
+
+.profile img{
+    width: 100px;
+}
+
+.profile figcaption{
+    margin: auto 0;
+}
+
+
+/* contactエリア */
+/* .contact h2{
+    font-size: var(--fontsize_headingPC);
+    font-family: var(--font_heading);
+    text-transform: uppercase;
+    font-weight: bold;
+} */
+
+/* ピンクのボタン同時に指定 */
+.accentButton{
+    font-family: var(--font_button);
+    font-size: var(--fontsize_button);
+    color: var(--color_button);
+    background-color: var(--color_accent);
+    font-weight: bold;
+    margin: 30px auto;
+    text-align: center;
+     padding: 10px 10px;
+    border-radius: var(--br_button);
+    width: 264px;
+}
+
+/* .accentButton a{    
+   
+} */
+
+/* footer・snsエリア */
+.snsHeading{
+    text-align: center;
+    font-size: 24px;
+   font-family: 'Noto Sans JP';
+   font-weight: 400;
+}
+
+.snsArea{
+    display: flex;
+    gap: 1rem;
+    margin-top: 200px;
+    justify-content: center;
+    align-items: end;
+}
+
+.snsArea p{
+    border-bottom: 1px solid var(--color_main);
+}
+
+footer{
+    text-align: center;
+    margin-top: 32px;
+}
+
+
+
+/* TOPページレスポンシブ */
+@media (max-width:824px){
+    /* 縦並び配置 */
+    .mainContents{
+        flex-direction: column;
+        gap: 80px;
+    }
+
+    /* 共通見出し中央配置 */
+    .heading{
+        text-align: center;
+        margin-top: 64px;
+    }
+
+    /* 表示順変更 */
+    .mainRight{
+        display: contents;
+    }
+
+    .works{
+        /* かけたプロパティリセット */
+        all: unset;
+        order: 2;
+        }
+    .profile{
+        order: 1;
+    }
+    .contact{
+        order: 3;
+    }
+    
+    
+    .profile , .works{
+        margin: 0 auto;
+    }
+
+
+
+    
+
+
+    /* Worksエリア */
+    .worksDetail{
+        display: flex;
+        flex-direction: column;
+        gap: 16px;
+        height: unset;
+    }
+    
+    .works p{
+        margin: 48px auto 0;
+    }
+
+    .worksDetail img{
+        width: 100%;
+    }
+
+    /* contact~SNS */
+    .sns{
+        margin: 88px auto 184px;
+    }
+}
+    
+
+
+
+
+
+/* ★★★★★ここからPROFILEページ */
+
+.profileTop{
+    display: flex;
+}
+
+.profileTop p{
+    font-weight: 500;
+    font-size: clamp(1rem, 0.7105rem + 1.0526vw, 1.5rem);
+   display: inline-block;
+   margin: auto 0 0 40px;
+}
+
+.profileAbout img{
+    width: 180px;
+}
+
+main h2{
+    font-size: var(--fontsize_headingPC);
+    font-family: var(--font_heading);
+    font-weight: 600;
+    text-transform: uppercase;
+}
+
+.profileAbout{
+    display: flex;
+    background-color: #ffffff;
+    border-radius: 32px;
+    margin: 32px 0 88px 0;
+    padding: 1rem;
+}
+
+.profileAbout h3{
+    font-size: var(--fontsize_heading3);
+    font-weight: 500;
+    text-transform: uppercase;
+    margin-bottom: 1.5rem;
+}
+
+main h3{
+    font-size: var(--fontsize_heading3);
+    font-weight: 500;
+}
+
+.profileDetail{
+    display: flex;
+    color: #28282c;
+}
+
+.profileLeft, .profileRight{
+    width: 50%;
+}
+
+.profileDetail p{
+    margin-bottom: 88px;
+}
+
+.profileDetail h3{
+    margin-bottom: 1.5rem;
+}
+
+.profileText p{
+    word-break: auto-phrase;
+}
+
+
+/* PROFILEページレスポンシブ */
+@media (max-width:824px){
+    /* 縦並び */
+    .profileDetail{
+        display: block;
+        }
+
+        .profileLeft , .profileRight{
+            display: inline;
+            text-align: center;
+        }
+
+     /* 自己紹介メインエリア */
+        .profileAbout{
+            flex-direction: column;
+        }
+
+        .profileAbout img {
+            margin: 0 auto;
+           
+        }
+        .profileText{
+             text-align: center;
+        }
+
+        .profileTop{
+            flex-direction: column;
+        }
+
+    .profileTop p{
+        margin: 1rem auto 0;
+
+        }
+}
+
+
+
+/* ここまで */
+
+
+
+/* ★★★★ここからWORKSページ */
+.worksHeading{
+    display: flex;
+    align-items: end;
+}
+
+.worksHeading h2{
+    margin-right: clamp(0.0625rem, 10.9211vw - 2.9408rem, 5.25rem);
+}
+
+.newWorks{
+    display: flex;
+    margin-top: 24px;
+    gap: 24px;
+    /* justify-content: space-between; */
+}
+
+.recentlyWorks{
+    display: flex;
+    gap: 24px;
+    margin: 0 auto;
+    }
+
+.newworksDetail{
+    margin-left: 24px;
+}
+
+.tag{
+    background-color: var(--color_accent);
+    border-radius: 8px;
+    display: inline-block;
+    padding: 8px;
+    color: #27263e;
+    margin: 48px 0;
+}
+
+.newWorks img{
+    width: 40%;
+}
+
+.newworksDate{
+    margin-bottom: 48px;
+}
+.newworksDetail h3{
+    margin-bottom: 1rem;
+}
+
+.worksCard{
+    margin-top: 88px;
+    border: 1px solid #581C87;
+    border-radius: 24px;
+    padding: 24px;
+    flex: 1;
+    background-color: #ffffff;
+}
+
+.worksCard p{
+    margin-bottom: 1rem;
+}
+
+.moreButton{
+    margin: 96px auto 72px;
+}
+
+
+/* WORKSページレスポンシブ */
+@media (max-width:824px){
+    .newWorks{
+        flex-direction: column;
+    }
+    .newWorks img{
+        display: block;
+        margin: 0 auto;
+    }
+    .newworksDetail{
+        text-align: center;
+    }
+
+    .worksHeading{
+        display: block;
+        text-align: center;
+    }
+    
+    /* PC版のレイアウトリセット */
+    .worksHeading h2{
+        margin-right: unset;
+    }
+    
+    .newworksDetail{
+        margin-left: unset;
+    }
+
+
+    /* WORKSカード */
+    .recentlyWorks{
+        flex-direction: column;
+    }
+    .worksCard p{
+        text-align: center;
+    }
+    .worksCard img{
+        display: block;
+        margin: 0 auto;
+    }
+}
+
+
+/* ここまで */
+
+
+/* ★★★★WORKSdetailページ */
+.detailMain{
+    display: flex;
+}
+
+.detailText h2{
+    color: var(--color_accent);
+    margin-bottom: 48px;
+}
+
+.detailMain h3{
+    font-size: 1rem;
+    margin-bottom: 1rem;
+}
+
+.detailMain p{
+    margin-bottom: 32px;
+}
+
+.listButton p{
+    font-size: 24px;
+}
+
+.listButton{
+    margin-top: 120px;
+    position: relative;
+    pointer-events: none;
+}
+
+.listButton::after{
+    content:'→';
+    position: absolute;
+    left: 12px;
+    bottom: -12px;
+    display: inline-block;
+    color: #ffffff;
+    background-color: var(--color_accent);
+    padding: 10px;
+    border-radius: 36px;
+
+    pointer-events: auto;
+    cursor: pointer;
+}
+
+
+.detailMain img{
+    object-fit: contain;
+    margin: 0 24px;
+    max-width: 300px;
+}
+
+/* WorksDetailレスポンシブ */
+@media (max-width:824px){
+    .detailMain{
+        flex-direction: column;
+        text-align: center;
+    }
+    
+    .detailMain img{
+        display: block;
+        margin: 32px auto 24px;
+    }
+
+    .worksBackBtn{
+        text-align: center;
+    }
+}
+
+
+/* ここまで */
+
+/* ★★★★ここからcontact */
+.contactHeading{
+    display: flex;
+    align-items: end;
+}
+
+form{
+    margin: 0 auto;
+    text-align: center;
+}
+
+input[type="text"],input[type="email"],textarea{
+    background-color: #ffffff;
+    margin: 8px 0 32px;
+    padding: 4px 8px;
+    width: 50%;
+}
+
+textarea{
+    height: 157px;
+}
+
+input[type="submit"]{
+    background-color: var(--color_accent);
+    padding: 10px;
+    text-transform: uppercase;
+    border-radius: 36px;
+    margin-bottom: 72px;
+    width: 180px;
+}
+
+.contactHeading{
+    margin-bottom: 56px;
+    gap: clamp(0.0625rem, 10.9211vw - 2.9408rem, 5.25rem);
+}
+
+.contactSNS{
+    margin: 88px 0 112px 0;
+}
+
+@media (max-width:824px){
+    .contactHeading{
+        display: block;
+        text-align: center;
+    }
+}
+
+
+/* form p{
+    text-align: left;
+} */
+
+
+/* ハンバーガーメニュー */
+
+.hamburger {
+  position: fixed;
+  top: 0;
+  right: 0;
+  width: 280px;
+  height: 80dvh;
+  background: #fff;
+  z-index: 50;
+  /* 画面の右外側に隠して操作も無効化しておく */
+  transform: translateX(100%);
+  visibility: hidden;
+  transition: transform 0.3s ease, visibility 0.3s ease;
+}
+
+
+.hamburger.is-open {
+  transform: translateX(0);
+  visibility: visible;
+  transition: transform 0.3s;
+}
+
+.hamburgerList{
+    flex-direction: column;
+    padding: 16px 0 0 8px;
+}
+
+/* ハンバーガーレスポンシブ */
+@media (max-width:824px){
+    #hamburgerIcon{
+        display: block;
+    }
+
+
+    header ul li:first-child::before{
+        display: none;
+    }
+
+    .pcHeader{
+        display: none;
+    }
+
+    .cancel{
+       position: absolute;
+       right: 16px;
+       top: 8px;
+       display: inline-block;
+       background-color: var(--color_main);
+       -webkit-mask: url("../images/やや太いバツのアイコン3.svg") no-repeat center / contain;
+       mask: url("../images/やや太いバツのアイコン3.svg") no-repeat center / contain;
+    }
+
+    .hamburger_sub{
+        color: var(--color_accent);
+    }
+
+
+    /* 共通パーツレスポンシブ */
+    /* 見出しの上のテキスト */
+    .headingText{
+        margin: 1rem 0 3rem 0;
+        }
+}
