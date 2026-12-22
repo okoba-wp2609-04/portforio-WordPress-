@@ -1,5 +1,12 @@
 @charset "utf-8";
 
+/* 
+Theme Name:Portfolio-RikakoOhkoba-
+Description:ポートフォリオサイト用テンプレート
+Varsion:1.0
+Author:Rikako.O
+ */
+
 :root{
     --color_base:#EEF2F6;
     --color_main:#5D5B93;
@@ -702,6 +709,10 @@ form{
     text-align: center;
 }
 
+label{
+    display: block;
+}
+
 input[type="text"],input[type="email"],textarea{
     background-color: #ffffff;
     margin: 8px 0 32px;
@@ -854,4 +865,10 @@ input[type="submit"]{
     .homeLink{
         text-align: center;
     }
+}
+
+/* カレント表示 */
+
+.pcHeader ul li .is_current{
+    color: var(--color_subText);
 }

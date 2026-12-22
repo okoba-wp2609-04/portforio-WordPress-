@@ -25,9 +25,10 @@
         <nav class="pcHeader">
             <ul>
                 <li><a href="<?php echo esc_url(home_url('/')); ?>">home</a></li>
-                <li><a href="profile.html">profile</a></li>
-                <li><a href="works.html">works</a></li>
-                <li><a href="contact.html">contact</a></li>
+                <li><a href="<?php echo esc_url(home_url('/')); ?>/profile/">profile</a></li>
+                <li><a href="<?php echo esc_url(home_url('/')); ?>/works/">works</a></li>
+                <li><a href="<?php echo esc_url(home_url('/')); ?>/contact/"
+                <?php if(is_page('contact')) echo ' class="is_current"'; ?>>contact</a></li>
             </ul>
             </nav>
 
