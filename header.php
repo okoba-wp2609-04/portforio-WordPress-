@@ -26,7 +26,8 @@
             <ul>
                 <li><a href="<?php echo esc_url(home_url('/')); ?>">home</a></li>
                 <li><a href="<?php echo esc_url(home_url('/')); ?>/profile/">profile</a></li>
-                <li><a href="<?php echo esc_url(home_url('/')); ?>/works/">works</a></li>
+                <li><a href="<?php echo esc_url(home_url('/')); ?>/works/"
+                <?php if(is_single()) echo ' class="is_current"'; ?>>works</a></li>
                 <li><a href="<?php echo esc_url(home_url('/')); ?>/contact/"
                 <?php if(is_page('contact')) echo ' class="is_current"'; ?>>contact</a></li>
             </ul>
