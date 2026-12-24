@@ -2,7 +2,7 @@
 
     <main class="innerWrap">
 
-        <h1><img src="images/Logo_sub.png" alt="ロゴ画像"></h1>
+        <h1><img src="<?php echo get_stylesheet_directory_uri(); ?>/images/Logo_sub.png" alt="ロゴ画像"></h1>
 
         <div class="worksHeading">
             <h2 class="heading">works</h2>
@@ -76,25 +76,7 @@
              <?php elseif ($wp_query->current_post <= 3): ?>
 
 
-
-
-
-            <!-- ?php 
-                $card = array(
-                    'post_type' => 'post',
-                    'posts_per_page' => 3,
-                    'offset' => 1,
-                    'post_status' => 'publish',
-                );
-
-                $second_query = new WP_Query($card);
-                
-                
-                if($second_query -> have_posts()):
-
-                    while($second_query -> have_posts()): $second_query -> the_post();
-                ? -->
-
+            
                 <div class="worksCard">
 
 

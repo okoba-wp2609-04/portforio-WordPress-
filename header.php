@@ -25,7 +25,8 @@
         <nav class="pcHeader">
             <ul>
                 <li><a href="<?php echo esc_url(home_url('/')); ?>">home</a></li>
-                <li><a href="<?php echo esc_url(home_url('/')); ?>profile/">profile</a></li>
+                <li><a href="<?php echo esc_url(home_url('/')); ?>profile/"
+                <?php if(is_page('profile')) echo ' class="is_current"' ?>>profile</a></li>
                 <li><a href="<?php echo esc_url(home_url('/')); ?>works/"
                 <?php if(is_single() || is_home()) echo ' class="is_current"'; ?>>works</a></li>
                 <li><a href="<?php echo esc_url(home_url('/')); ?>contact/"
