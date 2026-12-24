@@ -540,8 +540,26 @@ main h3{
     margin: 0 auto;
     }
 
+
+    /* 子要素が1つだけのときだけ中央配置 */
+    .recentlyWorks:has(> :only-child) {
+    justify-content: center;
+    }
+
+    /* ２つ以上の時は均等配置 */
+    .recentlyWorks:has(> :nth-child(2)) {
+    justify-content: center;
+
+    }
+
+
 .newworksDetail{
     margin-left: 24px;
+    flex: 1;
+}
+
+.newWorks a{
+    flex: 1;
 }
 
 .tag{
@@ -554,7 +572,9 @@ main h3{
 }
 
 .newWorks img{
-    width: 40%;
+    /* width: 40%; */
+    object-fit: contain;
+    height: 100%;
 }
 
 .newworksDate{
@@ -569,8 +589,9 @@ main h3{
     border: 1px solid #581C87;
     border-radius: 24px;
     padding: 24px;
-    flex: 1;
+    /* flex: 1; */
     background-color: #ffffff;
+    width: 300px;
 }
 
 .worksCard p{

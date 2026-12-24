@@ -10,7 +10,7 @@
 
             <?php if(has_post_thumbnail()): ?>
             <!-- <img src="images/スクリーンショット 2026-12-01 200554.png" alt="作品のサムネイル写真"> -->
-             <?php the_post_thumbnail('full'); ?>
+             <?php the_post_thumbnail('medium'); ?>
              <?php endif; ?>
 
             <?php get_template_part('parts' , 'worksdetail'); ?>
