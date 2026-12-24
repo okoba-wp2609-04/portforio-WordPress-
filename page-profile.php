@@ -8,7 +8,9 @@
 
         <h2 class="heading">profile</h2>
         <div class="profileAbout">
-            <img src="<?php echo get_stylesheet_directory_uri(); ?>/images/69.png" alt="プロフィール画像">
+
+            <?php echo wp_get_attachment_image(SCF::get('profile-img')); ?>
+
             <div class="profileText">
                 <h3>rikako ohkoba</h3>
                 <p>事務経験を経て、業務効率化に携わることを目指して、現在Web制作からスタート中です。
